@@ -28,56 +28,72 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 Step 1: Open Fusion, click New and choose Part Design. Save the file with the name of the part (base plate, gear arm, link, jaw or pin). The same method is repeated for every part of the gripper.
 
 Step 2: Click Create Sketch and select the plane on which the outline of the part is to be drawn.
+
 <img width="396" height="256" alt="image" src="https://github.com/user-attachments/assets/af214f5c-79c6-41e8-8055-4560d5a619d0" />
 
 Step 3: Open the Create menu in the sketch. Use Line, Circle, Arc, Slot, Polygon and Circular Pattern to draw the outline of the part: the plate with its holes and slot, the gear arm with its toothed hub, the link with a hole at each end, the jaw and the pin.
+
 <img width="237" height="482" alt="Screenshot 2026-11-13 210155" src="https://github.com/user-attachments/assets/c3bdb569-8515-4b8c-8511-384610964e6c" />
 
 Step 4: Use Trim from the Modify menu to remove the extra line segments so that each outline becomes one closed loop.
+
 <img width="210" height="103" alt="image" src="https://github.com/user-attachments/assets/309f5f00-1e93-4a87-b2fc-3e1198c555bc" />
 
 Step 5: Add constraints (coincident, concentric, tangent, horizontal, vertical) so that the sketch holds its shape.
+
 <img width="295" height="107" alt="image" src="https://github.com/user-attachments/assets/68094a14-cf91-4b9b-b732-ac6b2cafd9c9" />
 
 Step 6: Use Sketch Dimension (shortcut D) to give the sizes until the sketch is fully defined.
 
 Step 7: Click Finish Sketch to leave the sketch.
+
 <img width="202" height="173" alt="image" src="https://github.com/user-attachments/assets/17ee9884-0167-4595-8028-8078eca1f65c" />
 
-Step 8: Go to the Solid tab and use Extrude to give the closed profile its thickness. The Modify panel (Press Pull, Fillet, Shell, Combine, Move) is available for any finishing change. Save the part.
+Step 8: Go to the Solid tab and use Extrude to give the closed profile its thickness. The Modify panel (Press Pull, Fillet, Shell, Combine, Move) is available for any finishing change. Save the part assembly.
+
 <img width="375" height="171" alt="image" src="https://github.com/user-attachments/assets/aea41f06-fff2-498e-9e40-84dbe6667a70" />
-Assembly
+
 
 Step 9: Click New and choose Assembly Design. Save the file as ex.6.1. Right-click in the browser and use Add To Assembly (or New Component) to bring in the saved parts one by one: the base plate, the gear arms, the links, the jaws and the pins.
+
 <img width="227" height="507" alt="image" src="https://github.com/user-attachments/assets/b6bfd8ee-e846-4923-a4fc-cd35aa2b3e89" />
 
 Step 10: Select a component, right-click and choose Appearance. With Apply To set to Bodies/Components, pick a colour for it from the library so that every kind of part can be told apart: grey for the plate, blue for the gear arms, yellow for the links, red for the jaws and black for the pins. Click Close.
+
 <img width="277" height="347" alt="image" src="https://github.com/user-attachments/assets/ef5fdcd0-7ce8-4179-b554-5acced52b8bc" />
 
 Step 11: The parts are now in the design, each coloured and lying apart from the others, as shown below.
+
 <img width="425" height="270" alt="image" src="https://github.com/user-attachments/assets/7c885a39-804a-4fc5-be47-a14beea96899" />
 
 Step 12: Place the gear arm on the base plate with the hole of its toothed hub in line with the hole of the plate, so that it turns about that point.
+
 <img width="381" height="253" alt="image" src="https://github.com/user-attachments/assets/15656870-3688-40d7-972e-76aa15e8251a" />
 
 Step 13: Bring the link into position and connect it to the base plate and to the gear arm with joints, so that it swings between the two.
+
 <img width="407" height="252" alt="Screenshot 2026-12-07 201632" src="https://github.com/user-attachments/assets/689653bf-1f69-40ec-b618-74508a0a5388" />
 
 Step 14: Bring the jaw into position and connect it to the end of the gear arm and to the end of the link. The red jaw now follows the motion of the gear arm.
+
 <img width="385" height="215" alt="image" src="https://github.com/user-attachments/assets/7093678b-dc61-430c-ad36-4a784c6e9574" />
 
 Step 15: Insert the pin through the aligned holes of the arm, the link and the jaw so that the joint is held together.
+
 <img width="418" height="238" alt="image" src="https://github.com/user-attachments/assets/94507eb7-ee53-402f-8d03-5ba30ee59b05" />
 
 Step 16: Repeat the same arrangement on the other side of the base plate, mirrored, so that the teeth of the two blue gear arms mesh with each other. The two jaws now open and close together.
 
 Step 17: Click New and choose Drawing, select the design ex.6.1 and click Create New.
+
 <img width="402" height="255" alt="image" src="https://github.com/user-attachments/assets/49a8c1c6-344b-4b1a-93bd-83a43563c878" />
 
 Step 18: In the Create Drawing window choose Manual, standard ISO, units mm, sheet size A3 (420 mm by 297 mm), landscape, 1 sheet, then click OK.
+
 <img width="267" height="288" alt="image" src="https://github.com/user-attachments/assets/419d9586-30d2-4402-aa87-4b1aee3ddaed" />
 
 Step 19: In the Drawing View window select the design, set the orientation, choose the style and the scale, and switch on the center marks and center lines. Click on the sheet to place the base view and press OK. Place the other views (side views and an isometric view) beside it.
+
 <img width="205" height="455" alt="Screenshot 2026-12-07 202017" src="https://github.com/user-attachments/assets/58603211-53a8-45d3-9999-2283f9226ea0" />
 
 Step 20: Add center marks and center lines to the holes and gears of the views.
